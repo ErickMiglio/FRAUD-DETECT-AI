@@ -250,6 +250,4 @@ Documentação interativa: `http://localhost:8000/docs`
 
 ---
 
-## 📝 Licença
 
-MIT License
